@@ -18,7 +18,7 @@
 
 ## Требования
 
-- **Node.js 18+** (проверка: `node --version`), npm (`npm --version`)
+- **Node.js 20+** (проверка: `node --version`), npm (`npm --version`)
 - Git
 - Запущенный локальный **Juice Shop v20.5.0** на `http://localhost:3000`
 
@@ -53,7 +53,7 @@ npx playwright install chromium
 # npx playwright install --with-deps chromium
 ```
 
-Необязательно: `cp .env.example .env` и поменять `BASE_URL`, если Juice Shop запущен не на порту 3000.
+Необязательно: если Juice Shop запущен не на порту 3000, задайте переменную перед запуском: `BASE_URL=http://адрес:порт npm test`.
 
 ## Проверка окружения
 
