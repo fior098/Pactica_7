@@ -8,3 +8,5 @@ playwright/.cache/
 .DS_Store
 .idea/
 .vscode/
+all_files.txt
+juice-shop/

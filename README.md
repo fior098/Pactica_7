@@ -7,18 +7,18 @@
 
 | № | Участник | GitHub | Зона ответственности | Ветка |
 |---|----------|--------|----------------------|-------|
-| 1 | _ФИО_ | _@ник_ | Настройка проекта и тестового окружения | `feature/project-setup` |
-| 2 | _ФИО_ | _@ник_ | Page Object Model | `feature/page-objects` |
-| 3 | _ФИО_ | _@ник_ | Автотест JS-TC-01 | `feature/test-js-tc-01` |
-| 4 | _ФИО_ | _@ник_ | Автотест JS-TC-02 | `feature/test-js-tc-02` |
-| 5 | _ФИО_ | _@ник_ | Прогоны, отчётность, ручные JS-TC-03/04 | `feature/test-reporting` |
+| 1 | Омаров Фазил | @fior098 | Настройка проекта и тестового окружения | `feature/project-setup` |
+| 2 | Мюзиев Андрей | _@ник_ | Page Object Model | `feature/page-objects` |
+| 3 | Осипов Владислав | _@ник_ | Автотест JS-TC-01 | `feature/test-js-tc-01` |
+| 4 | Сабия Александр | _@ник_ | Автотест JS-TC-02 | `feature/test-js-tc-02` |
+| 5 | Нгуен Тхи Тхю Зыонг | _@ник_ | Прогоны, отчётность, ручные JS-TC-03/04 | `feature/test-reporting` |
 
 Состав команды: Омаров Фазил, Мюзиев Андрей, Осипов Владислав, Сабия Александр, Нгуен Тхи Тхю Зыонг.
 Проверяющий: [@valeriazeng](https://github.com/valeriazeng) (должен иметь доступ к репозиторию).
 
 ## Требования
 
-- **Node.js 18+** (проверка: `node --version`), npm (`npm --version`)
+- **Node.js 20+** (проверка: `node --version`), npm (`npm --version`)
 - Git
 - Запущенный локальный **Juice Shop v20.5.0** на `http://localhost:3000`
 
@@ -53,7 +53,7 @@ npx playwright install chromium
 # npx playwright install --with-deps chromium
 ```
 
-Необязательно: `cp .env.example .env` и поменять `BASE_URL`, если Juice Shop запущен не на порту 3000.
+Необязательно: если Juice Shop запущен не на порту 3000, задайте переменную перед запуском: `BASE_URL=http://адрес:порт npm test`.
 
 ## Проверка окружения
 
