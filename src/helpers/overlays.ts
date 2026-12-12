@@ -1,5 +1,6 @@
 import type { BrowserContext, Page } from '@playwright/test';
 import { BASE_URL, COOKIES } from '../config/env';
+import { CatalogPage } from '../pages/CatalogPage';
 
 /**
  * Шаг 1 (профилактика): заранее ставим cookie, по которым Juice Shop
@@ -38,6 +39,5 @@ export async function dismissOverlays(page: Page): Promise<void> {
  * и хотя бы одна карточка товара.
  */
 export async function waitForCatalog(page: Page): Promise<void> {
-  await page.getByText('All Products', { exact: true }).waitFor({ state: 'visible' });
-  await page.locator('mat-card.mat-mdc-card, mat-card').first().waitFor({ state: 'visible' });
+  await new CatalogPage(page).expectLoaded();
 }
