@@ -16,7 +16,13 @@ export default defineConfig({
 
   reporter: [
     ['list'],
-    ['html', { open: 'never' }],
+    [
+    'html',
+    {
+      open: 'never',
+      outputFolder: process.env.PW_HTML_REPORT_DIR || 'playwright-report',
+    },
+    ],
     ['json', { outputFile: 'test-results/results.json' }], // для подсчёта passed/failed/skipped (участник 5)
   ],
 

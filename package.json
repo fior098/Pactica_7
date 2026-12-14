@@ -11,7 +11,8 @@
     "codegen": "playwright codegen http://localhost:3000",
     "report": "playwright show-report",
     "check:env": "tsc --noEmit && echo \"TypeScript OK\"",
-    "install:browsers": "playwright install chromium"
+    "install:browsers": "playwright install chromium",
+    "test:twice": "node scripts/run-twice.mjs"
   },
   "engines": {
     "node": ">=20"
