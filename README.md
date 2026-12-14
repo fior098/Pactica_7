@@ -293,3 +293,41 @@ Skipped и Flaky тестов.
 
 
 ## Результаты двух полных прогонов
+
+Полные прогоны выполнены после слияния JS-TC-01 и JS-TC-02 в `main`.
+
+**Окружение:**
+- ОС: Windows 11.
+- Node.js: v24.14.0.
+- Playwright: Chromium.
+- Тестовый стенд: OWASP Juice Shop v20.5.0 (`http://localhost:3000`).
+- Запуск: `npm run test:twice`.
+
+**Результаты:**
+
+| Показатель | Прогон 1 | Прогон 2 |
+|---|---:|---:|
+| Passed | 9 | 9 |
+| Failed | 0 | 0 |
+| Skipped | 0 | 0 |
+| Flaky | 0 | 0 |
+
+В каждом прогоне выполнено 9 тестов: 3 SETUP, 4 POM, JS-TC-01 и JS-TC-02.
+
+Оба последовательных прогона завершились успешно. Ошибок и нестабильных тестов не обнаружено. Ручная очистка тестовых данных между запусками не потребовалась.
+
+JSON-отчёты:
+- `reports/run-1.json`
+- `reports/run-2.json`
+
+HTML-отчёты:
+- `reports/html-run-1/index.html`
+- `reports/html-run-2/index.html`
+
+Для просмотра HTML-отчёта:
+
+`npx playwright show-report reports/html-run-1`
+
+или
+
+`npx playwright show-report reports/html-run-2`
